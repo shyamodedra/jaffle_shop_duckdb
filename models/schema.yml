@@ -29,6 +29,13 @@ models:
       - name: total_order_amount
         description: Total value (AUD) of a customer's orders
 
+      - name: customer_lifetime_discount
+        description: >
+          Total value (AUD) of all coupon payments made by this customer across
+          all orders. Zero for customers who have never used a coupon.
+        tests:
+          - not_null
+
   - name: orders
     description: This table has basic information about orders, as well as some derived facts based on payments
 
